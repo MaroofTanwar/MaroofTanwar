@@ -1,17 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:38bdf8&height=180&section=header&text=Maroof%20Tanwar&fontSize=46&fontColor=0f172a&animation=twinkling&fontAlignY=35" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=220&section=header&text=Maroof%20Tanwar&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer&descAlignY=55&descSize=20" width="100%"/>
 
-<a href="https://github.com/MaroofTanwar">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Building+modern+web+experiences;Creating+AI-powered+projects;Always+learning%2C+always+building" alt="Typing SVG" />
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Building+React+%26+Node.js+Applications;Working+with+Firebase+%26+MongoDB;Passport+Pro+AI+%7C+Wedding+Project" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=MaroofTanwar&label=Profile%20Views&color=7dd3fc&style=flat-square" alt="Profile Views"/>
-<a href="https://github.com/MaroofTanwar?tab=followers">
-  <img src="https://img.shields.io/github/followers/MaroofTanwar?label=Followers&style=flat-square&color=7dd3fc" alt="Followers"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=MaroofTanwar&label=Profile%20Views&color=7dd3fc&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/MaroofTanwar?label=Followers&style=for-the-badge&color=7dd3fc" alt="GitHub followers"/>
 
 </div>
 
@@ -22,44 +20,68 @@
 ```ts
 const maroofTanwar = {
   title: "Full Stack Developer",
-  stack: ["ReactJS", "Python", "Flet", "Flutter"],
+
+  stack: {
+    frontend: [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "React",
+      "Vite",
+      "Tailwind CSS"
+    ],
+    backend: [
+      "Express.js",
+      "Node.js"
+    ],
+    database: [
+      "Firebase",
+      "MongoDB"
+    ]
+  },
+
   launchedProjects: [
     "PassPort-Pro-AI",
     "wedding"
   ],
+
   certifications: [],
-  status: "Building and learning",
+
+  status: "Full Stack Developer",
+
   openTo: []
 };
 ```
 
 ## 🚀 Featured Projects
 
-### 1. PassPort-Pro-AI
+### 📸 PassPort-Pro-AI
 
-An AI-powered passport photo web application focused on creating polished, ready-to-use passport photos with a modern user experience.
+An AI-powered passport photo maker focused on creating professional passport photos with a simple and modern web experience.
 
-[![PassPort-Pro-AI](https://github-readme-stats.vercel.app/api/pin/?username=MaroofTanwar&repo=PassPort-Pro-AI&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc)](https://github.com/MaroofTanwar/PassPort-Pro-AI)
+[![PassPort-Pro-AI](https://github-readme-stats.vercel.app/api/pin/?username=MaroofTanwar&repo=PassPort-Pro-AI&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff&border_color=7dd3fc)](https://github.com/MaroofTanwar/PassPort-Pro-AI)
 
 | Layer | Technology |
 |---|---|
-| Frontend | ReactJS |
-| Application | AI-powered web experience |
+| Frontend | React, Vite, JavaScript, HTML5, CSS3, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | Firebase, MongoDB |
 
 **[🌐 Live](https://passport-pro-ai.netlify.app/) · [💻 Code](https://github.com/MaroofTanwar/PassPort-Pro-AI)**
 
 ---
 
-### 2. Wedding
+### 💍 Wedding
 
-A modern digital wedding invitation project designed to provide an elegant and interactive online invitation experience.
+A modern wedding invitation web project designed to provide a polished digital experience for wedding celebrations.
 
-[![wedding](https://github-readme-stats.vercel.app/api/pin/?username=MaroofTanwar&repo=wedding&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc)](https://github.com/MaroofTanwar/wedding)
+[![wedding](https://github-readme-stats.vercel.app/api/pin/?username=MaroofTanwar&repo=wedding&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff&border_color=7dd3fc)](https://github.com/MaroofTanwar/wedding)
 
 | Layer | Technology |
 |---|---|
-| Frontend | ReactJS |
-| Application | Interactive web experience |
+| Frontend | React, Vite, JavaScript, HTML5, CSS3, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | Firebase, MongoDB |
 
 **[🌐 Live](https://wedding-1234.netlify.app/) · [💻 Code](https://github.com/MaroofTanwar/wedding)**
 
@@ -69,20 +91,23 @@ A modern digital wedding invitation project designed to provide an elegant and i
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML5 CSS3 JavaScript"/>
 </p>
 
 ### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=react,flutter" alt="ReactJS and Flutter"/>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" alt="React Vite Tailwind CSS"/>
 </p>
 
-### Application Development
+### Backend / Infra
 <p>
-  <img src="https://skillicons.dev/icons?i=python" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js Express.js"/>
 </p>
 
-> Flet is part of my application-development stack alongside Python.
+### Database
+<p>
+  <img src="https://skillicons.dev/icons?i=firebase,mongodb" alt="Firebase MongoDB"/>
+</p>
 
 ---
 
@@ -90,16 +115,19 @@ A modern digital wedding invitation project designed to provide an elegant and i
 
 <div align="center">
 
-<a href="https://github.com/MaroofTanwar">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MaroofTanwar&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff" alt="Maroof Tanwar GitHub Stats"/>
-</a>
-<a href="https://github.com/MaroofTanwar">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaroofTanwar&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=ffffff" alt="Top Languages"/>
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=MaroofTanwar&show_icons=true&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff&border_color=7dd3fc&hide_border=false" height="180" alt="Maroof Tanwar GitHub Stats"/>
 
-<br/><br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaroofTanwar&layout=compact&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff&border_color=7dd3fc&hide_border=false" height="180" alt="Maroof Tanwar Top Languages"/>
 
-<img src="https://streak-stats.demolab.com?user=MaroofTanwar&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc&sideLabels=7dd3fc" alt="GitHub Streak"/>
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=MaroofTanwar&theme=nord&hide_border=false&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="Maroof Tanwar GitHub Streak"/>
 
 </div>
 
@@ -109,7 +137,7 @@ A modern digital wedding invitation project designed to provide an elegant and i
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=MaroofTanwar&theme=nord&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=MaroofTanwar&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Maroof Tanwar GitHub Trophies"/>
 
 </div>
 
@@ -119,24 +147,21 @@ A modern digital wedding invitation project designed to provide an elegant and i
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MaroofTanwar&theme=nord&bg_color=0f172a&color=7dd3fc&line=7dd3fc&point=7dd3fc&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MaroofTanwar&theme=nord&color=7dd3fc&line=7dd3fc&point=7dd3fc&area=true&hide_border=false" alt="Maroof Tanwar Contribution Activity Graph"/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Connect
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/maroof-tanwar-a043a3282">
-  <img src="https://img.shields.io/badge/LinkedIn-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=0f172a" alt="LinkedIn"/>
+<a href="https://www.linkedin.com/in/maroof-tanwar-a043a3282/">
+  <img src="https://img.shields.io/badge/LinkedIn-Maroof%20Tanwar-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:tanwarmaroof@gmail.com">
-  <img src="https://img.shields.io/badge/Email-7dd3fc?style=for-the-badge&logo=gmail&logoColor=0f172a" alt="Email"/>
-</a>
-<a href="https://github.com/MaroofTanwar">
-  <img src="https://img.shields.io/badge/GitHub-7dd3fc?style=for-the-badge&logo=github&logoColor=0f172a" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Email-tanwarmaroof%40gmail.com-7dd3fc?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
@@ -145,6 +170,6 @@ A modern digital wedding invitation project designed to provide an elegant and i
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,100:7dd3fc&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=130&section=footer&animation=twinkling" width="100%"/>
 
 </div>
